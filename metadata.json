@@ -1,0 +1,6 @@
+{
+  "name": "Oto Servis Takip Sistemi",
+  "description": "Sanayi esnafı (oto tamircileri, elektrikçiler, kaportacılar) için mobil uyumlu, basit ve reklam alanlı araç kayıt ve arşiv takip sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
